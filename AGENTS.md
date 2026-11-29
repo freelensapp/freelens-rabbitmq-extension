@@ -13,7 +13,7 @@ Management API), opens a port-forward from the Freelens main process and renders
 overview, queues, exchanges, connections and messages through the Management API.
 
 - **Language**: TypeScript 7.x
-- **Runtime**: Freelens >= 2.0.0 (extension API v2)
+- **Runtime**: Freelens >= 2.1.0 (extension API v2)
 - **Toolchain**: Node.js 24.x (`mise.toml` with `mise.lock`; Node also in `.nvmrc`)
 - **Package manager**: pnpm 12.x (`packageManager`, run through corepack)
 - **License**: MIT
