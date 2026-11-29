@@ -41,8 +41,8 @@ architecture, tailored for RabbitMQ.
 
 ## Requirements
 
-- **Freelens >= 2.0.0** (extension API v2). Freelens 1.x needs the 0.4.x
-  releases of this extension.
+- **Freelens >= 2.1.0** (extension API v2). Freelens 2.0 needs version 1.0.0
+  of this extension, and Freelens 1.x the 0.4.x releases.
 - **RabbitMQ management plugin** enabled on the brokers. It is included in
   the `*-management` images, in the RabbitMQ Cluster Operator and in the
   Bitnami chart.
