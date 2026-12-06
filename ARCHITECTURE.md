@@ -2,11 +2,11 @@
 
 Two processes, as every Freelens extension:
 
-| Layer | Location | Role |
-| --- | --- | --- |
-| Renderer | `src/renderer/` | React pages registered as `clusterPages` + sidebar menus. Talks to Main only through `RabbitmqIpcRenderer`. |
-| Common | `src/common/` | `ipc.ts` (channel names + DTOs), `errors.ts` (typed error serialised through Electron's message-only rejection), `constants.ts`, `target.ts`. |
-| Main | `src/main/` | `RabbitmqIpcMain` registers one handler per channel and delegates to the engine. |
+| Layer    | Location        | Role                                                                                                                                          |
+| -------- | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Renderer | `src/renderer/` | React pages registered as `clusterPages` + sidebar menus. Talks to Main only through `RabbitmqIpcRenderer`.                                   |
+| Common   | `src/common/`   | `ipc.ts` (channel names + DTOs), `errors.ts` (typed error serialised through Electron's message-only rejection), `constants.ts`, `target.ts`. |
+| Main     | `src/main/`     | `RabbitmqIpcMain` registers one handler per channel and delegates to the engine.                                                              |
 
 ## Engine (`src/main/rabbitmq/`)
 
