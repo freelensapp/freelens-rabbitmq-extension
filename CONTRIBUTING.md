@@ -20,7 +20,7 @@ pnpm rabbitmq:up && pnpm itest && pnpm rabbitmq:down
 ## Ground rules
 
 - **Read-only by default.** Anything that mutates a broker (publish, purge, delete, policies…) must be gated by
-  `RabbitmqSessionManager.assertWriteMode` in Main *and* confirmed in the UI. Message peeks always use
+  `RabbitmqSessionManager.assertWriteMode` in Main _and_ confirmed in the UI. Message peeks always use
   `ackmode: ack_requeue_true`.
 - **Secrets stay in Main.** Credential values are read from Kubernetes Secrets in the Main process and never sent
   to the renderer or written to disk.

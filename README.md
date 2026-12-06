@@ -59,11 +59,11 @@ architecture, tailored for RabbitMQ.
 
 <!-- markdownlint-disable MD013 -->
 
-| Source | Found through | Credentials |
-| --- | --- | --- |
-| RabbitMQ Cluster Operator `RabbitmqCluster` resources | CRs and their client Service | The `<cluster>-default-user` Secret, the operator CA Secret for TLS listeners |
+| Source                                                            | Found through                                                                   | Credentials                                                                                           |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| RabbitMQ Cluster Operator `RabbitmqCluster` resources             | CRs and their client Service                                                    | The `<cluster>-default-user` Secret, the operator CA Secret for TLS listeners                         |
 | In-cluster Services exposing the Management API (`15672`/`15671`) | Services next to AMQP (`5672`/`5671`): Bitnami charts, hand-rolled StatefulSets | The Secret referenced by `RABBITMQ_DEFAULT_USER/PASS` or `RABBITMQ_USERNAME/PASSWORD` on the workload |
-| Any discovered target | The error panel of the target | Manual username and password, held in the Main process for the session only |
+| Any discovered target                                             | The error panel of the target                                                   | Manual username and password, held in the Main process for the session only                           |
 
 <!-- markdownlint-enable MD013 -->
 
@@ -120,18 +120,18 @@ offers a username and password form.
   through the Freelens proxy, plus a small JSON-over-HTTP client on Node's
   core `http`/`https`.
 - **Views**
-  - *Clusters*: every discovered target with provider, version, replicas,
+  - _Clusters_: every discovered target with provider, version, replicas,
     ports and credential source.
-  - *Overview*: object totals, message rates, cluster and session facts,
+  - _Overview_: object totals, message rates, cluster and session facts,
     per-node memory, disk and file descriptor gauges and alarms.
-  - *Health*: read-only checks that list what needs attention, critical
+  - _Health_: read-only checks that list what needs attention, critical
     first: resource alarms and the headroom before them, partitions, crashed
     or minority queues, quorum queues with offline or missing replicas,
     backlogs with no consumers, growing backlogs, redeliveries, consumers
     stuck at their prefetch and unroutable publishes. Each finding links to
     the queue, channel or node concerned; **What is checked** lists every
     rule and threshold.
-  - *Queues*: sortable table (ready, unacked, total, consumers, publish and
+  - _Queues_: sortable table (ready, unacked, total, consumers, publish and
     deliver rates, memory, features) with a detail drawer: definition,
     bindings, consumers and the **Message Inspector**. The inspector decodes
     dead-letter headers (`x-death`): each dead-lettered message shows why it
@@ -143,9 +143,9 @@ offers a username and password form.
     are published back to the queue they failed in (default) or to their
     original exchange and routing key, and the originals stay in the
     dead-letter queue.
-  - *Exchanges*: table with publish in and out rates, drawer with outgoing
+  - _Exchanges_: table with publish in and out rates, drawer with outgoing
     and incoming bindings and a Publish form.
-  - *Connections*: live tabs for connections, channels (prefetch, unacked,
+  - _Connections_: live tabs for connections, channels (prefetch, unacked,
     confirm and tx mode) and consumers, and a **Clients** tab that groups the
     connections by the workload or pod that opened them, busiest first, with
     each client's share of all connections. Peer addresses are matched to pod

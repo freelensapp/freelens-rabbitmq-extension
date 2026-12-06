@@ -9,9 +9,9 @@ spec:
   selector:
     app: rabbitmq
   ports:
-    - name: amqp
-      port: 5672
-      targetPort: amqp
-    - name: http
-      port: 15672
-      targetPort: http
+  - name: amqp
+    port: 5672
+    targetPort: amqp
+  - name: http
+    port: 15672
+    targetPort: http
